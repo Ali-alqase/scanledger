@@ -1,0 +1,30 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "sample-service",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "DEMO-2026-0001",
+          "PkgName": "demo-crypto",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "",
+          "Severity": "MEDIUM",
+          "Description": "Synthetic fixture only; not a real advisory."
+        },
+        {
+          "VulnerabilityID": "DEMO-2026-0002",
+          "PkgName": "demo-old",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "2.0.0",
+          "Severity": "HIGH",
+          "Description": "Synthetic fixture only; not a real advisory."
+        }
+      ]
+    }
+  ]
+}

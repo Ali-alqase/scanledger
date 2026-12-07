@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.scanledger/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+demo-output/
+private-reports/
+local-reports/
+.env
+.env.*
+.DS_Store
